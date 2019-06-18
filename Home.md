@@ -4,11 +4,11 @@ JsonLoggerLibrary is a fast and light tool to print json formatted string in log
 ## Download
 Step 1. Add the JitPack repository to your build file
 ```groovy
-  allprojects {
-		repositories {
-			maven { url 'https://jitpack.io' }
-		}
-	}
+allprojects {
+  repositories {
+    maven { url 'https://jitpack.io' }
+  }
+}
 ```
 
 
